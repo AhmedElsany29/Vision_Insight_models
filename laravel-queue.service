@@ -1,0 +1,17 @@
+[Unit]
+Description=Laravel Queue Worker
+After=network.target
+
+[Service]
+Type=simple
+User=www
+Group=www
+Restart=always
+RestartSec=3
+WorkingDirectory=/www/wwwroot/vision-admin.softwerak.com
+ExecStart=/usr/bin/php /www/wwwroot/vision-admin.softwerak.com/artisan queue:work --queue=docker-builds,docker-containers,default --tries=3 --timeout=1800 --sleep=3 --max-time=3600
+StandardOutput=append:/www/wwwroot/vision-admin.softwerak.com/storage/logs/worker.log
+StandardError=append:/www/wwwroot/vision-admin.softwerak.com/storage/logs/worker.log
+
+[Install]
+WantedBy=multi-user.target 

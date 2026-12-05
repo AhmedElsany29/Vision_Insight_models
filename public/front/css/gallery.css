@@ -1,0 +1,943 @@
+/* Existing styles */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+.image-container {
+  position: relative;
+  display: inline-block;
+  margin: 10px;
+}
+
+body {
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+  padding: 0px auto;
+}
+
+.background {
+  background-color: #000;
+
+}
+
+.cardi {
+
+  height: auto;
+  width: 100vw;
+  /* align-self: center;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.cardi3 {
+  background-image: url("../img/Untitled-3.png");
+  background-position: center;
+  background-size: cover;
+  height: auto;
+  width: 100vw;
+  align-self: center;
+
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  padding: auto;
+
+}
+
+.cardi2 {
+  padding: 5px 10%;
+  background-image: linear-gradient(to right, #D125EA, #285DFA);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  /* Optional: Add some space between the inline elements */
+}
+
+.cardi2 .but,
+.cardi .ser,
+.dropbtn {
+  display: inline-block;
+}
+
+.ser {
+  display: inline;
+}
+
+.ser input {
+  font-size: 23px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.842);
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+.ser button {
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  background-color: #1b1b68da;
+  color: white;
+  padding: 10px;
+  border: none;
+  align-items: center;
+}
+
+form button i {
+  font-size: large;
+}
+
+.but {
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  display: inline;
+  margin: 10px 10px;
+  padding: 10px;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #1b1b68da;
+  border: none;
+  font-size: 23px;
+}
+
+.but:hover {
+  background-color: #27277ada;
+
+}
+
+.checkbox {
+  display: none;
+}
+
+/* Hide the default checkbox */
+.checkbox {
+  display: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans', sans-serif;
+
+}
+
+.heddin {
+  display: none;
+}
+
+
+h2 {
+  text-align: center;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  margin: 100px auto;
+  padding: 20px;
+  gap: 10px;
+}
+
+.card-list .card-item {
+  background-image: linear-gradient(#5d5afd, #7145f3);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 5px 10px rgba(73, 73, 73, 0.55);
+  list-style: none;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: border 0.5s ease;
+  width: 250px;
+  height: auto;
+}
+
+.card-list .card-item img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card-list span {
+  display: inline-block;
+  background: #f6f1ee;
+  margin-top: 32px;
+  padding: 8px 15px;
+  font-size: 0.75rem;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+
+form {
+  margin: 0px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+@media (max-width: 1200px) {
+  .card-list .card-item {
+    padding: 15px;
+  }
+}
+
+
+.card-list {
+  margin: 0 auto;
+}
+
+.container2 {
+
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.container2 input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  margin-left: 5px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 30px;
+  width: 30px;
+  background-color: #eee;
+}
+
+/* On mouse-over, add a grey background color */
+.container2:hover input~.checkmark {
+  background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.containe2 input:checked~.checkmark {
+  background-color: #2196F3;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the checkmark when checked */
+.container2 input:checked~.checkmark:after {
+  display: block;
+}
+
+/* Style the checkmark/indicator */
+.container2 .checkmark:after {
+  left: 11px;
+  top: 5px;
+  width: 10px;
+  height: 16px;
+  border: solid #980f6d;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+/* For tablets (portrait) */
+@media (max-width: 768px) {
+  .card-item {
+    width: 200px;
+    /* Adjust width for smaller screens */
+  }
+
+  .card-item h3 {
+    font-size: 1.2rem;
+  }
+
+  .but {
+    margin: 10px 20px;
+    padding: 8px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
+
+/* For mobile devices (landscape) */
+@media (max-width: 576px) {
+  .card-item {
+    width: 180px;
+    /* Adjust width for smaller screens */
+  }
+
+  .card-item h3 {
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+
+  .but {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+  }
+
+  .image-container {
+    margin: 5px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+/* For mobile devices (portrait) */
+@media (max-width: 400px) {
+  .card-item {
+    width: 150px;
+    /* Adjust width for smaller screens */
+  }
+
+  .card-item h3 {
+    font-size: 0.9rem;
+  }
+
+  .card-item img {
+    border-radius: 4px;
+  }
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Chettan+2&family=Calligraffitti&display=swap');
+
+
+
+
+.card-item h5 {
+  font-family: "Trirong", serif;
+  color: #fff;
+  text-align: center;
+  margin-top: 28px;
+  font-weight: 600;
+}
+
+.divi {
+  display: block;
+  width: 95%;
+  padding: 0px 70px;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  margin: auto;
+}
+
+
+
+
+/* //////// */
+.wrapper {
+  margin: auto;
+
+  padding-top: 60px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Container */
+.container1 {
+  background-color: hsla(218, 76%, 51%, 0.64);
+  padding: 20px;
+  border-radius: 30px;
+
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.279),
+    0 0 0 1px rgba(0, 0, 0, 0.279);
+  margin: auto;
+  width: 800px;
+  height: 400px;
+  align-content: center;
+
+}
+
+
+/* Heading */
+h1 {
+  color: #ffffff;
+  font-family: 'Varela Round', sans-serif;
+  letter-spacing: -.5px;
+  font-weight: 800;
+  padding-bottom: 10px;
+  text-shadow: 0 0 3px #ffffff, 0 0 5px #080606;
+}
+
+/* Upload Container */
+.upload-container {
+  background-color: #efc6cf;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+/* Border Container */
+.border-container {
+  border: 5px dashed rgba(198, 198, 198, 0.65);
+  padding: 20px;
+}
+
+/* File Browser */
+#file-browser {
+  text-decoration: none;
+  color: rgb(22, 42, 255);
+  border-bottom: 3px dotted rgba(22, 22, 255, 0.85);
+}
+
+#file-browser:hover {
+  color: rgb(0, 0, 255);
+  border-bottom: 3px dotted rgba(0, 0, 255, 0.85);
+}
+
+/* Icons */
+.icons {
+  color: #95afc0;
+  opacity: 0.55;
+}
+
+/* Navigation Link */
+.nav-link {
+  color: #130f40;
+}
+
+/* Form */
+form {
+  align-items: center;
+  align-self: center;
+  align-content: center;
+}
+
+/* Column */
+.col-md-4 {
+  display: inline;
+}
+
+/* Buttons */
+.btn {
+
+  width: 110px;
+  height: 30px;
+  background-color: #b3b0b3;
+  color: white;
+  border: #b3b0b3;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px 0 rgba(255, 255, 255, 0.525), 0 3px 20px 0 rgba(255, 255, 255, 0.47);
+}
+
+.btn:hover {
+  background-color: #9b999b;
+  color: white;
+  border: #9b999b;
+}
+
+.btn1 {
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  font-family: 'Varela Round', sans-serif;
+  width: 110px;
+  height: 30px;
+  background-color: #9b999b;
+  color: white;
+  border-radius: 10px;
+  border: 1px solid #9b999b;
+  padding: 6px 12px;
+  box-shadow: 0 8px 16px 0 rgba(255, 255, 255, 0.2), 0 6px 20px 0 rgba(255, 255, 255, 0.19);
+}
+
+.btn1:hover {
+  background-color: #9b999b;
+  color: white;
+  border: #9b999b;
+}
+
+/* Hide File Input */
+input[type="file"] {
+  display: none;
+}
+
+/* Custom Button */
+.button-17 {
+  align-items: center;
+  appearance: none;
+  background-color: #fff;
+  border-radius: 24px;
+  border-style: none;
+  box-shadow: rgba(0, 0, 0, .2) 0 3px 5px -1px, rgba(0, 0, 0, .14) 0 6px 10px 0, rgba(0, 0, 0, .12) 0 1px 18px 0;
+  box-sizing: border-box;
+  color: #3c4043;
+  cursor: pointer;
+  display: inline-flex;
+  fill: currentcolor;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: .25px;
+  line-height: normal;
+  max-width: 100%;
+  overflow: visible;
+  padding: 2px 24px;
+  position: relative;
+  text-align: center;
+  text-transform: none;
+  transition: box-shadow 280ms cubic-bezier(.4, 0, .2, 1), opacity 15ms linear 30ms, transform 270ms cubic-bezier(0, 0, .2, 1) 0ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: auto;
+  will-change: transform, opacity;
+  z-index: 0;
+}
+
+.button-17:hover {
+  background: #F6F9FE;
+  color: #d33565;
+}
+
+.button-17:active {
+  box-shadow: 0 4px 4px 0 rgb(60 64 67 / 30%), 0 8px 12px 6px rgb(60 64 67 / 15%);
+  outline: none;
+}
+
+.button-17:focus {
+  outline: none;
+  border: 2px solid #4285f4;
+}
+
+.button-17:not(:disabled) {
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+.button-17:not(:disabled):hover {
+  box-shadow: rgba(60, 64, 67, .3) 0 2px 3px 0, rgba(60, 64, 67, .15) 0 6px 10px 4px;
+}
+
+.button-17:not(:disabled):focus {
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+.button-17:not(:disabled):active {
+  box-shadow: rgba(60, 64, 67, .3) 0 4px 4px 0, rgba(60, 64, 67, .15) 0 8px 12px 6px;
+}
+
+.button-17:disabled {
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+.wrapper h2 {
+  color: white;
+  font-family: "Trirong", serif;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Tablets and Larger Devices */
+@media (max-width: 768px) {
+  .wrapper {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .button-17 {
+    font-size: 13px;
+    padding: 2px 18px;
+    height: 44px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+  .wrapper {
+    max-width: 100%;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .button-17 {
+    font-size: 12px;
+    padding: 2px 15px;
+    height: 40px;
+  }
+
+  .container1 {
+    padding: 15px;
+  }
+
+}
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  background-color: #1b1b68da;
+  color: white;
+  padding: 10px;
+  font-size: 23px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  width: 200px;
+  max-height: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  z-index: 1;
+  overflow: scroll;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #242476da;
+
+}
+
+
+.custom-select-container {
+  align-self: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  margin: 40px;
+}
+
+.custom-select-label {
+  margin-bottom: 5px;
+  font-size: 16px;
+  color: white;
+}
+
+.custom-select-wrapper {
+  position: relative;
+  width: 200px;
+}
+
+.custom-select {
+  position: relative;
+  width: 100%;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.custom-select:after {
+  content: '\25BC';
+  /* Downward arrow */
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.custom-options {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.custom-options.active {
+  display: block;
+}
+
+.custom-options div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.custom-options div:hover {
+  background-color: #f1f1f1;
+}
+
+
+#myInput {
+  box-sizing: border-box;
+  background-image: url('searchicon.png');
+  background-position: 14px 12px;
+  background-repeat: no-repeat;
+  font-size: 16px;
+  padding: 14px 20px 12px 45px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+}
+
+#myInput:focus {
+  outline: 3px solid #ddd;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 230px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown a:hover {
+  background-color: #ddd;
+}
+
+.show {
+  display: block;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.circle {
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+  margin: 0px 15px;
+
+  border-radius: 50%;
+  padding: 35px 0px;
+  color: white;
+  font-size: 20px;
+  width: 168px;
+  height: 168px;
+  background-image: linear-gradient(#127dffd9, #de1fabd1);
+}
+
+.num {
+  font-weight: bold;
+  font-size: 29px;
+}
+
+.footer-back {
+  background-image: linear-gradient(#2E5BF9, #CE26EB);
+  padding: 10px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.social {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+
+}
+
+.mx-2 {
+  background-color: rgba(255, 255, 255, 0.523);
+  border-radius: 50%;
+  padding: 10px;
+  width: 50px;
+  height: 50px;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+
+
+input[type="checkbox"] {
+  display: inline;
+  margin: 10px;
+
+}
+
+input[type="checkbox"]:hover {
+  background-color: rgb(209, 207, 207);
+}
+
+.mod {
+  display: inline-flex !important;
+  color: #285DFA;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.button-d {
+  background-color: #285cfac9;
+  border-radius: 0px 10px;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+.files1 {
+  color: white;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.888) 0%, rgba(110, 160, 229, 0.86) 100%) !important;
+  backdrop-filter: blur(15.0698px);
+  /* Note: backdrop-filter has minimal browser support */
+  border-radius: 20px;
+  width: 70% !important;
+  padding: 20px;
+  margin: 10px auto;
+  height: 88vh !important;
+}
+
+.ele p {
+  color: #000 ;
+  font-size: 18px;
+}
+
+.dropbtn1 {
+  background-color: #4CAF50;
+  color: rgb(0, 0, 0);
+  padding: 8px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  /* Rectangle 131 */
+  font-size: 20px;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(15.0698px);
+  /* Note: backdrop-filter has minimal browser support */
+  border-radius: 15px;
+  display: flex;
+  flex-direction: row;
+  gap: 180px;
+  justify-content: center;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown1 {
+  position: relative;
+  display: inline-block;
+  width: 50%;
+  margin-top: 5px;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  width: 100%;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+
+}
+
+/* Show the dropdown menu on hover */
+.dropdown1:hover .dropdown-content {
+  display: block;
+
+}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+button:hover {
+  transform: scale(1.01) !important;
+}
+
+.p-btn {
+  border: none;
+  background: linear-gradient(90deg, rgba(40, 93, 250, 0.74) 0%, rgba(209, 37, 234, 0.74) 100%);
+  box-shadow: 0px 3px 58px rgba(201, 201, 201, 0.25);
+  backdrop-filter: blur(2px);
+  /* Note: backdrop-filter has minimal browser support */
+  border-radius: 10px;
+  padding: 10px;
+  width: 40%;
+  color: white;
+  margin: 15px auto;
+  display: block;
+}
+.p-btn1{
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  margin: 0px 10px;
+}
